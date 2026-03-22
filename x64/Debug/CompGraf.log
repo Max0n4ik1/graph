@@ -1,0 +1,10 @@
+﻿  CompGraf.cpp
+C:\Users\marti\source\repos\Okrugin_MA_ASUb-24-2\CompGraf\CompGraf.cpp(46,25): warning C4305: аргумент: усечение из "double" в "GLclampf"
+C:\Users\marti\source\repos\Okrugin_MA_ASUb-24-2\CompGraf\CompGraf.cpp(46,20): warning C4305: аргумент: усечение из "double" в "GLclampf"
+     Создается библиотека C:\Users\marti\source\repos\Okrugin_MA_ASUb-24-2\x64\Debug\CompGraf.lib и объект C:\Users\marti\source\repos\Okrugin_MA_ASUb-24-2\x64\Debug\CompGraf.exp
+LINK : warning LNK4098: библиотека по умолчанию "MSVCRT" конфликтует с использованием других библиотек; используйте /NODEFAULTLIB:library
+LINK : warning LNK4217: Символ "glewInit", определенный в "glew.obj", импортирован "CompGraf.obj" в функции "main".
+LINK : warning LNK4217: Символ "glewGetErrorString", определенный в "glew.obj", импортирован "CompGraf.obj" в функции "main".
+LINK : warning LNK4217: Символ "glewGetString", определенный в "glew.obj", импортирован "CompGraf.obj" в функции "main".
+LINK : warning LNK4217: Символ "glewExperimental", определенный в "glew.obj", импортирован "CompGraf.obj" в функции "main".
+  CompGraf.vcxproj -> C:\Users\marti\source\repos\Okrugin_MA_ASUb-24-2\x64\Debug\CompGraf.exe
