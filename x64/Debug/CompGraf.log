@@ -1,10 +1,27 @@
 ﻿  CompGraf.cpp
-C:\Users\marti\source\repos\Okrugin_MA_ASUb-24-2\CompGraf\CompGraf.cpp(46,25): warning C4305: аргумент: усечение из "double" в "GLclampf"
-C:\Users\marti\source\repos\Okrugin_MA_ASUb-24-2\CompGraf\CompGraf.cpp(46,20): warning C4305: аргумент: усечение из "double" в "GLclampf"
+C:\Users\marti\source\repos\Okrugin_MA_ASUb-24-2\CompGraf\CompGraf.cpp(120,29): warning C4244: инициализация: преобразование "GLint" в "float", возможна потеря данных
+C:\Users\marti\source\repos\Okrugin_MA_ASUb-24-2\CompGraf\CompGraf.cpp(121,15): warning C4244: аргумент: преобразование "float" в "GLint", возможна потеря данных
      Создается библиотека C:\Users\marti\source\repos\Okrugin_MA_ASUb-24-2\x64\Debug\CompGraf.lib и объект C:\Users\marti\source\repos\Okrugin_MA_ASUb-24-2\x64\Debug\CompGraf.exp
 LINK : warning LNK4098: библиотека по умолчанию "MSVCRT" конфликтует с использованием других библиотек; используйте /NODEFAULTLIB:library
 LINK : warning LNK4217: Символ "glewInit", определенный в "glew.obj", импортирован "CompGraf.obj" в функции "main".
 LINK : warning LNK4217: Символ "glewGetErrorString", определенный в "glew.obj", импортирован "CompGraf.obj" в функции "main".
-LINK : warning LNK4217: Символ "glewGetString", определенный в "glew.obj", импортирован "CompGraf.obj" в функции "main".
+LINK : warning LNK4217: Символ "__glewBindBuffer", определенный в "glew.obj", импортирован "CompGraf.obj" в функции "main".
+LINK : warning LNK4217: Символ "__glewBufferData", определенный в "glew.obj", импортирован "CompGraf.obj" в функции "main".
+LINK : warning LNK4217: Символ "__glewGenBuffers", определенный в "glew.obj", импортирован "CompGraf.obj" в функции "main".
+LINK : warning LNK4217: Символ "__glewAttachShader", определенный в "glew.obj", импортирован "CompGraf.obj" в функции "main".
+LINK : warning LNK4217: Символ "__glewCompileShader", определенный в "glew.obj", импортирован "CompGraf.obj" в функции "main".
+LINK : warning LNK4217: Символ "__glewCreateProgram", определенный в "glew.obj", импортирован "CompGraf.obj" в функции "main".
+LINK : warning LNK4217: Символ "__glewCreateShader", определенный в "glew.obj", импортирован "CompGraf.obj" в функции "main".
+LINK : warning LNK4217: Символ "__glewEnableVertexAttribArray", определенный в "glew.obj", импортирован "CompGraf.obj" в функции "main".
+LINK : warning LNK4217: Символ "__glewGetShaderInfoLog", определенный в "glew.obj", импортирован "CompGraf.obj" в функции "main".
+LINK : warning LNK4217: Символ "__glewGetShaderiv", определенный в "glew.obj", импортирован "CompGraf.obj" в функции "main".
+LINK : warning LNK4217: Символ "__glewGetUniformLocation", определенный в "glew.obj", импортирован "CompGraf.obj" в функции "main".
+LINK : warning LNK4217: Символ "__glewLinkProgram", определенный в "glew.obj", импортирован "CompGraf.obj" в функции "main".
+LINK : warning LNK4217: Символ "__glewShaderSource", определенный в "glew.obj", импортирован "CompGraf.obj" в функции "main".
+LINK : warning LNK4217: Символ "__glewUniform4f", определенный в "glew.obj", импортирован "CompGraf.obj" в функции "main".
+LINK : warning LNK4217: Символ "__glewUseProgram", определенный в "glew.obj", импортирован "CompGraf.obj" в функции "main".
+LINK : warning LNK4217: Символ "__glewVertexAttribPointer", определенный в "glew.obj", импортирован "CompGraf.obj" в функции "main".
+LINK : warning LNK4217: Символ "__glewBindVertexArray", определенный в "glew.obj", импортирован "CompGraf.obj" в функции "main".
+LINK : warning LNK4217: Символ "__glewGenVertexArrays", определенный в "glew.obj", импортирован "CompGraf.obj" в функции "main".
 LINK : warning LNK4217: Символ "glewExperimental", определенный в "glew.obj", импортирован "CompGraf.obj" в функции "main".
   CompGraf.vcxproj -> C:\Users\marti\source\repos\Okrugin_MA_ASUb-24-2\x64\Debug\CompGraf.exe
